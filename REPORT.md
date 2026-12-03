@@ -31,7 +31,7 @@ Dùng số ảnh trong `selections/roundN.txt` làm mẫu số. Lấy số box t
 | Vòng | Số ảnh đã duyệt / số ảnh được chọn | Số box giữ / chỉnh / đổi lớp / thêm / xóa | ID ảnh bất định tiêu biểu và vì sao model phân vân |
 |---|---:|---|---|
 | round1 | 15/15 | 39 / 17 / 4 / 10 / 11 | `d19_239` (bất định 0,954, cao nhất vòng). Giả thuyết: nhóm xe bên phải chồng lên nhau. Tôi không chắc còn nguyên nhân nào khác. |
-| round2 | 15/15 | 23 / 22 / 0 / 14 / 5 | `d19_207` (bất định 0,846, cao nhất vòng). Tôi chưa xác định được vì sao model phân vân. |
+| round2 | 15/15 | 23 / 22 / 0 / 14 / 5 | `d19_207` (bất định 0,846, cao nhất vòng). Giả thuyết: vật bị cắt, bị che và nhỏ. Chạy lại model vòng 1 cho thấy ba box bất định nhất là xe nhỏ giữa đường (cao 17 px, độ tin cậy 0,447), xe trắng bị bụi cây che (phần nhìn thấy khoảng 10 px, dưới ngưỡng 16 px, 0,447) và minivan bị cột đèn che một phần (0,626). Xe bị cắt ở mép trái ít bất định hơn (0,762) và không nằm trong ba box tính điểm. |
 
 Nếu đã hoàn thành vòng 3, thêm một dòng vào bảng.
 
